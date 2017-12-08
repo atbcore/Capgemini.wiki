@@ -1,4 +1,5 @@
-
+# Informacje
+[DB Info](https://github.com/atbcore/Capgemini/wiki/Db-info#db-info)
 
 1. Utworzyć bazę danych o nazwie np. CapgeminiDb
 2. Utworzyć uzytkownika np. Login=CapgeminiUser, Password=BigApple i nadać mu uprawnienia datareader i datawriter
