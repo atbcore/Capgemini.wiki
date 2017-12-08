@@ -2,7 +2,7 @@
 
 1. Utworzyć bazę danych o nazwie np. CapgeminiDb
 2. Utworzyć uzytkownika np. Login=CapgeminiUser, Password=BigApple i nadać mu uprawnienia datareader i datawriter
-3. Utworzyć tabelę oo nazwie Customer:
+3. Utworzyć tabelę o nazwie Customer:
 
 USE [CapgeminiDb]
 GO
